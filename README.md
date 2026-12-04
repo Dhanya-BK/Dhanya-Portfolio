@@ -24,8 +24,11 @@ Hi, I'm Dhanya! This is my personal portfolio website, built to show my projects
 
 📬 Contact
 🐙 GitHub: https://github.com/Dhanya-BK
+
 💼 LinkedIn: https://www.linkedin.com/in/dhanya-b-k-633562297/
+
 ✉️ Email: dhanyabk06@gmail.com
+
 <div align="center">
 
 Made by Dhanya B K
