@@ -1,7 +1,8 @@
 <div align="center">
 ✨ Dhanya B K | Portfolio ✨
+--------------------------------
 🤖 AI & ML Engineering Student
-
+----------------------------------
 Live Site LinkedIn GitHub
 
 </div>
